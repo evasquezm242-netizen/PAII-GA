@@ -1,0 +1,766 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" 
+    content="width=device-width, 
+    initial-scale=1.0">
+
+    <title>Mi Portafolio | Elda Lisseth</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+        rel="stylesheet">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <style>
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #fff9fb;
+            color: #55434f;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        /* MENU DE NAVEGACION */
+
+        .navbar {
+            background-color: #f7e3ed;
+            padding: 15px 0;
+        }
+
+        .navbar-brand {
+            color: #a64d79;
+            font-weight: 700;
+            font-size: 23px;
+        }
+
+        .navbar-brand:hover {
+            color: #a64d79;
+        }
+
+        .nav-link {
+            color: #80566b;
+            font-weight: 500;
+            margin-left: 12px;
+        }
+
+        .nav-link:hover {
+            color: #c76b9b;
+        }
+
+        /* SECCION INICIO */
+
+        .inicio {
+            background: linear-gradient(135deg, #fce4ec, #eadcf8, #fff0e6);
+            padding: 95px 0;
+            color: #654b5b;
+        }
+
+        .inicio h1 {
+            font-size: 45px;
+            font-weight: 700;
+            color: #a64d79;
+        }
+
+        .inicio h3 {
+            color: #8d6685;
+            font-weight: 500;
+        }
+
+        .inicio p {
+            line-height: 1.9;
+            font-size: 17px;
+        }
+
+        /* FOTOGRAFIA */
+
+        .perfil-img {
+            width: 260px;
+            height: 260px;
+            object-fit: cover;
+            object-position: center;
+            border-radius: 50%;
+            border: 8px solid white;
+            box-shadow: 0 8px 25px rgba(166, 77, 121, 0.20);
+        }
+
+        .btn-personalizado {
+            background-color: #c76b9b;
+            color: white;
+            border-radius: 30px;
+            padding: 12px 28px;
+            font-weight: 600;
+            border: none;
+            transition: 0.3s;
+        }
+
+        .btn-personalizado:hover {
+            background-color: #a64d79;
+            color: white;
+            transform: translateY(-3px);
+        }
+
+        .btn-claro {
+            background-color: white;
+            color: #a64d79;
+            border-radius: 30px;
+            padding: 12px 28px;
+            font-weight: 600;
+        }
+
+        .btn-claro:hover {
+            background-color: #f7e3ed;
+            color: #a64d79;
+        }
+
+        /* SECCIONES */
+
+        .seccion {
+            padding: 75px 0;
+        }
+
+        .titulo {
+            color: #a64d79;
+            font-weight: 700;
+            margin-bottom: 40px;
+            text-align: center;
+        }
+
+        .subtitulo {
+            color: #a86b91;
+            font-weight: 600;
+        }
+
+        /* SOBRE MI */
+
+        .sobre-mi {
+            background-color: white;
+        }
+
+        .dato {
+            background-color: #fff1f6;
+            padding: 20px;
+            border-radius: 15px;
+            height: 100%;
+        }
+
+        .dato h5 {
+            color: #a64d79;
+            font-weight: 600;
+        }
+
+        .tarjeta {
+            border: none;
+            border-radius: 18px;
+            background-color: white;
+            box-shadow: 0 5px 18px rgba(166, 77, 121, 0.08);
+            transition: 0.3s;
+        }
+
+        .tarjeta:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 10px 25px rgba(166, 77, 121, 0.15);
+        }
+
+        .icono {
+            font-size: 42px;
+            margin-bottom: 12px;
+        }
+
+        .tarjeta h5 {
+            color: #a64d79;
+            font-weight: 600;
+        }
+
+        /* HABILIDADES */
+
+        .habilidades {
+            background-color: #fff1f6;
+        }
+
+        .servicios {
+            background-color: #fdf8ff;
+        }
+
+        .contacto {
+            background: linear-gradient(135deg, #f3ddec, #e9ddf6);
+        }
+
+        .formulario {
+            background-color: white;
+            border-radius: 20px;
+            padding: 35px;
+            box-shadow: 0 5px 20px rgba(166, 77, 121, 0.10);
+        }
+
+        .form-control {
+            border-radius: 10px;
+            padding: 12px;
+            border: 1px solid #ead3e0;
+        }
+
+        .form-control:focus {
+            border-color: #c76b9b;
+            box-shadow: 0 0 0 0.2rem rgba(199, 107, 155, 0.15);
+        }
+
+        footer {
+            background-color: #8d607b;
+            color: white;
+            padding: 25px;
+        }
+
+        @media (max-width: 768px) {
+
+            .inicio {
+                text-align: center;
+                padding: 65px 0;
+            }
+
+            .inicio h1 {
+                font-size: 34px;
+            }
+
+            .perfil-img {
+                width: 210px;
+                height: 210px;
+                margin-top: 25px;
+            }
+
+            .seccion {
+                padding: 55px 0;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg sticky-top">
+
+        <div class="container">
+
+            <a class="navbar-brand" href="#inicio">
+                Elda Lisseth ♡
+            </a>
+
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse" data-bs-target="#menu">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <div class="collapse navbar-collapse" id="menu">
+
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#inicio">Inicio</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#sobremi">Sobre mí</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#habilidades">Habilidades</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#servicios">Servicios</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contacto">Contacto</a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+
+    <!-- SECCION INICIO -->
+
+    <header class="inicio" id="inicio">
+
+        <div class="container">
+
+            <div class="row align-items-center">
+
+                <div class="col-md-7">
+
+                    <p class="subtitulo">
+                        ¡Bienvenido/a a mi portafolio!
+                    </p>
+
+                    <h1>¡Hola! Soy Elda Lisseth</h1>
+
+                    <h3 class="mt-3">
+                        Estudiante de Ingeniería de Sistemas
+                    </h3>
+
+                    <p class="mt-4">
+
+                        Me apasiona la tecnología, el desarrollo web
+                        y la creación de soluciones digitales.
+                        Soy una persona responsable, creativa y
+                        comprometida con mi crecimiento profesional.
+
+                    </p>
+
+                    <a href="#contacto"
+                        class="btn btn-personalizado mt-3">
+
+                        ¡Contrátame!
+
+                    </a>
+
+                    <a href="#sobremi"
+                        class="btn btn-claro mt-3 ms-2">
+
+                        Conóceme
+
+                    </a>
+
+                </div>
+
+
+                <div class="col-md-5 text-center mt-4 mt-md-0">
+
+                    <!-- MI FOTOGRAFIA -->
+
+                    <img src="img/foto-perfil.webp.png"
+                        class="perfil-img"
+                        alt="Fotografía de Elda Lisseth">
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </header>
+
+    <section class="seccion sobre-mi" id="sobremi">
+
+        <div class="container">
+
+            <h2 class="titulo">Sobre mí ♡</h2>
+
+            <div class="row justify-content-center">
+
+                <div class="col-md-9 text-center">
+
+                    <p class="fs-5">
+
+                        Soy Elda Lisseth, estudiante de Ingeniería
+                        de Sistemas en la Universidad Nacional de
+                        Cajamarca.
+
+                    </p>
+
+                    <p>
+
+                        Me interesa el desarrollo de páginas web,
+                        la programación y las nuevas tecnologías.
+                        Me considero una persona con ganas de aprender,
+                        asumir nuevos desafíos y poner en práctica
+                        mis conocimientos.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="row g-3 mt-4">
+
+                <div class="col-md-4">
+
+                    <div class="dato text-center">
+
+                        <h5>🎓 Formación</h5>
+
+                        <p>Ingeniería de Sistemas</p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-md-4">
+
+                    <div class="dato text-center">
+
+                        <h5>🏛️ Universidad</h5>
+
+                        <p>Universidad Nacional de Cajamarca</p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-md-4">
+
+                    <div class="dato text-center">
+
+                        <h5>📍 Ubicación</h5>
+
+                        <p>Cajamarca, Perú</p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="seccion habilidades" id="habilidades">
+
+        <div class="container">
+
+            <h2 class="titulo">Mis habilidades</h2>
+
+            <div class="row g-4">
+
+                <div class="col-md-3 col-6">
+
+                    <div class="card tarjeta text-center h-100">
+
+                        <div class="card-body">
+
+                            <div class="icono">🌐</div>
+
+                            <h5>HTML5</h5>
+
+                            <p>
+                                Estructuración de páginas web.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-md-3 col-6">
+
+                    <div class="card tarjeta text-center h-100">
+
+                        <div class="card-body">
+
+                            <div class="icono">🎨</div>
+
+                            <h5>CSS3</h5>
+
+                            <p>
+                                Diseño y estilos web.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-md-3 col-6">
+
+                    <div class="card tarjeta text-center h-100">
+
+                        <div class="card-body">
+
+                            <div class="icono">💻</div>
+
+                            <h5>JavaScript</h5>
+
+                            <p>
+                                Interactividad en páginas web.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-md-3 col-6">
+
+                    <div class="card tarjeta text-center h-100">
+
+                        <div class="card-body">
+
+                            <div class="icono">🗄️</div>
+
+                            <h5>Bases de datos</h5>
+
+                            <p>
+                                Organización de información.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- SECCION SERVICIOS -->
+
+    <section class="seccion servicios" id="servicios">
+
+        <div class="container">
+
+            <h2 class="titulo">Servicios que puedo ofrecer</h2>
+
+            <div class="row g-4">
+
+                <div class="col-md-4">
+
+                    <div class="card tarjeta h-100 text-center">
+
+                        <div class="card-body">
+
+                            <div class="icono">💻</div>
+
+                            <h5>Desarrollo Web</h5>
+
+                            <p>
+
+                                Creación de páginas web modernas,
+                                atractivas y adaptables a diferentes
+                                dispositivos.
+
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-md-4">
+
+                    <div class="card tarjeta h-100 text-center">
+
+                        <div class="card-body">
+
+                            <div class="icono">📱</div>
+
+                            <h5>Diseño Responsivo</h5>
+
+                            <p>
+
+                                Diseño de interfaces que se adaptan
+                                a computadoras, tablets y celulares.
+
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-md-4">
+
+                    <div class="card tarjeta h-100 text-center">
+
+                        <div class="card-body">
+
+                            <div class="icono">⚙️</div>
+
+                            <h5>Soluciones Informáticas</h5>
+
+                            <p>
+
+                                Apoyo en proyectos de programación,
+                                organización de datos y soluciones
+                                tecnológicas básicas.
+
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- SECCION CONTACTO -->
+
+    <section class="seccion contacto" id="contacto">
+
+        <div class="container">
+
+            <h2 class="titulo">¡Trabajemos juntas! 💗</h2>
+
+            <p class="text-center mb-5">
+
+                ¿Tienes un proyecto o necesitas mis servicios?
+                Escríbeme y con gusto podremos conversar.
+
+            </p>
+
+            <div class="row justify-content-center">
+
+                <div class="col-md-7">
+
+                    <div class="formulario">
+
+                        <form id="formulario">
+
+                            <div class="mb-3">
+
+                                <label class="form-label">
+                                    Nombre completo
+                                </label>
+
+                                <input type="text"
+                                    class="form-control"
+                                    id="nombre"
+                                    placeholder="Escribe tu nombre"
+                                    required>
+
+                            </div>
+
+
+                            <div class="mb-3">
+
+                                <label class="form-label">
+                                    Correo electrónico
+                                </label>
+
+                                <input type="email"
+                                    class="form-control"
+                                    id="correo"
+                                    placeholder="ejemplo@gmail.com"
+                                    required>
+
+                            </div>
+
+
+                            <div class="mb-3">
+
+                                <label class="form-label">
+                                    ¿En qué puedo ayudarte?
+                                </label>
+
+                                <textarea class="form-control"
+                                    id="mensaje"
+                                    rows="4"
+                                    placeholder="Cuéntame sobre tu proyecto"
+                                    required></textarea>
+
+                            </div>
+
+
+                            <button type="submit"
+                                class="btn btn-personalizado w-100">
+
+                                Enviar mensaje ♡
+
+                            </button>
+
+                        </form>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <footer class="text-center">
+
+        <p class="mb-1">
+            © 2026 Elda Lisseth | Mi Portafolio Profesional
+        </p>
+
+        <small>
+            Ingeniería de Sistemas - Universidad Nacional de Cajamarca
+        </small>
+
+        <p class="mt-2 mb-0">
+            Diseñado con cariño ♡
+        </p>
+
+    </footer>
+
+    <script>
+
+        document.getElementById("formulario").addEventListener("submit",
+            function(event) {
+
+                event.preventDefault();
+
+                let nombre = document.getElementById("nombre").value;
+
+                let correo = document.getElementById("correo").value;
+
+                let mensaje = document.getElementById("mensaje").value;
+
+                let telefono = "51987978935";
+
+                let texto = "Hola, soy " + nombre +
+                    ". Mi correo es: " + correo +
+                    ". Mi mensaje: " + mensaje;
+
+                let url = "https://wa.me/" + telefono +
+                    "?text=" + encodeURIComponent(texto);
+
+                window.open(url, "_blank");
+
+            });
+
+    </script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js">
+    </script>
+
+</body>
+
+</html>
